@@ -1,0 +1,1 @@
+if("serviceWorker" in navigator)navigator.serviceWorker.register("/mosaic-constructed/study-sw.js",{scope:"/mosaic-constructed/",updateViaCache:"none"}).catch(()=>console.warn("Offline launch unavailable"));
